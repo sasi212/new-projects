@@ -1,0 +1,225 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: black;
+    color: rgb(130, 123, 123);
+}
+
+.navbar{
+    height: 100px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.logo{
+    color: orange;
+    height: inherit;
+    display: flex;
+    justify-content: end;
+    margin-top: 50px;
+}
+
+.menu span{
+    margin-right: 20px;
+    font-size: 18px;
+}
+
+.right span{
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+.subscribe{
+    background-color: orange;
+    border: none;
+    padding: 6px 12px;
+    margin-right: 15px;
+    border-radius: 4px;
+}
+
+
+.hero{
+    height: 380px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+}
+
+
+.hero-text{
+    width: 40%;
+}
+
+.hero-text h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero-text p{
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.section{
+    padding: 30px;
+}
+
+.section h1{
+    margin-bottom: 15px;
+}
+
+.cards{
+    display: flex;
+}
+
+.card{
+    width: 250px;
+    margin-right: 20px;
+}
+
+.card img{
+    width: 100%;
+    height: 300px;
+}
+
+
+.card p{
+    margin-top: 5px;
+    font-size: 20px;
+}
+.section1{
+    padding: 30px;
+}
+
+.section1 h1{
+    margin-bottom: 15px;
+}
+.recent{
+    display: flex;
+}
+
+.card1{
+    width: 250px;
+    margin-right: 20px;
+}
+.card1 img{
+    width: 100%;
+    height: 300px;
+}
+
+.card1 p{
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+.section2{
+    padding: 30px;
+}
+.award{
+    display: flex;
+}
+
+.card2{
+    width: 250px;
+    margin-right: 20px;
+}
+.card2 img{
+    width: 100%;
+    height: 300px;
+}
+
+.card2 p{
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+section3{
+    padding: 30px;
+}
+.horror{
+    display: flex;
+}
+
+.card3{
+    width: 250px;
+    margin-right: 20px;
+}
+.card3 img{
+    width: 100%;
+    height: 300px;
+}
+.card3 p{
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+.aha-footer{
+    background-color: black;
+    color: lightgray;
+    padding: 30px;
+}
+
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-col{
+    width: 16%;
+}
+
+.footer-col h4{
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-col p{
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.footer-col i{
+    color: orange;
+    margin-right: 8px;
+}
+
+.footer-col .app{
+    margin-top: 15px;
+}
+
+.footer-col .contact{
+    margin-top: 15px;
+    color: orange;
+}
+
+.cookie-bar{
+    margin-top: 25px;
+    padding-top: 10px;
+    border-top: 1px solid gray;
+    text-align: center;
+    font-size: 18px;
+}
+
+.cookie-bar span{
+    color: orange;
+}
+.hero-text{
+    margin-top: 70px;
+    margin-left: -30px;
+}
+.right{
+    border-radius: 100px;
+}
